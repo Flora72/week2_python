@@ -1,4 +1,3 @@
-```markdown
 # Python List Manipulation Task
 
 ## Description
